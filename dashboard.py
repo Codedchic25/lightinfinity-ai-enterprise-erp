@@ -15,8 +15,8 @@ if cale_proiect not in sys.path:
 
 st.set_page_config(page_title="Light Infinity AI ERP", layout="wide")
 
-from app.core.base import Base, Client
-from app.db.connection import SessionLocal, engine
+from app.core.base import Base, Client  # noqa: E402
+from app.db.connection import SessionLocal, engine  # noqa: E402
 
 
 # ==========================================
